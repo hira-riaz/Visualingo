@@ -1,0 +1,158 @@
+{
+  "category": "Supermarket",
+  "tier_available_in": ["easy"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "supermarket_aisle",
+      "display_name": "Grocery Aisle",
+      "image_prompt": "A supermarket aisle with shelves stocked with packaged goods, cans, and boxes. A woman is pushing a shopping cart and comparing two products, reading a label. A man is reaching up to a high shelf for an item. A shopping list is visible in the woman's hand.",
+      "explanation": "A woman is comparing products and reading labels while pushing her cart down the aisle, and a man is reaching for an item on a high shelf.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "shelf", "synonyms": []},
+          {"word": "cart", "synonyms": ["trolley"]},
+          {"word": "buy", "synonyms": ["purchase"]},
+          {"word": "product", "synonyms": ["item"]},
+          {"word": "box", "synonyms": []},
+          {"word": "can", "synonyms": ["tin"]},
+          {"word": "list", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "compare", "synonyms": []},
+          {"word": "label", "synonyms": []},
+          {"word": "brand", "synonyms": []},
+          {"word": "reach for", "synonyms": ["grab"]},
+          {"word": "restock", "synonyms": ["refill"]},
+          {"word": "packaged goods", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "consumer choice", "synonyms": []},
+          {"word": "expiration date", "synonyms": ["best-before date"]},
+          {"word": "inventory", "synonyms": ["stock"]},
+          {"word": "price comparison", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the woman is pushing a shopping cart",
+        "she is reading a product label",
+        "the man is reaching for an item on a high shelf",
+        "she is comparing two products",
+        "she is checking her shopping list"
+      ]
+    },
+    {
+      "scene_id": "supermarket_checkout",
+      "display_name": "Checkout Counter",
+      "image_prompt": "A supermarket checkout counter with a cashier scanning items on a conveyor belt. A customer is placing groceries onto the belt while another waits in line behind, checking their phone. A receipt is printing at the register, and reusable shopping bags sit nearby.",
+      "explanation": "A cashier is scanning a customer's groceries at the checkout while another customer waits in line and a receipt prints out.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "pay", "synonyms": []},
+          {"word": "cashier", "synonyms": []},
+          {"word": "bag", "synonyms": []},
+          {"word": "line", "synonyms": ["queue"]},
+          {"word": "money", "synonyms": ["cash"]},
+          {"word": "receipt", "synonyms": []},
+          {"word": "wait", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "scan", "synonyms": []},
+          {"word": "conveyor belt", "synonyms": []},
+          {"word": "checkout", "synonyms": ["register"]},
+          {"word": "card payment", "synonyms": ["pay by card"]},
+          {"word": "total amount", "synonyms": ["total cost"]},
+          {"word": "reusable bag", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "transaction", "synonyms": []},
+          {"word": "self-checkout", "synonyms": []},
+          {"word": "point of sale", "synonyms": []},
+          {"word": "loyalty points", "synonyms": ["reward points"]}
+        ]
+      },
+      "actions": [
+        "the cashier is scanning the groceries",
+        "the customer is placing items on the conveyor belt",
+        "someone is waiting in line",
+        "the receipt is printing",
+        "the customer is paying by card"
+      ]
+    },
+    {
+      "scene_id": "supermarket_produce",
+      "display_name": "Fruit & Vegetable Section",
+      "image_prompt": "A colorful fruit and vegetable section with neatly arranged displays of apples, bananas, tomatoes, and lettuce. A man is weighing bags of fruit on a scale. A woman is picking out fresh vegetables and placing them in a bag, inspecting them closely.",
+      "explanation": "A man is weighing fruit on a scale while a woman inspects and picks fresh vegetables to put in her bag.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "fruit", "synonyms": []},
+          {"word": "vegetable", "synonyms": []},
+          {"word": "fresh", "synonyms": []},
+          {"word": "apple", "synonyms": []},
+          {"word": "bag", "synonyms": []},
+          {"word": "pick", "synonyms": ["choose"]},
+          {"word": "scale", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "weigh", "synonyms": []},
+          {"word": "ripe", "synonyms": []},
+          {"word": "inspect", "synonyms": ["examine"]},
+          {"word": "organic", "synonyms": []},
+          {"word": "produce section", "synonyms": []},
+          {"word": "seasonal", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "perishable", "synonyms": []},
+          {"word": "locally sourced", "synonyms": []},
+          {"word": "quality control", "synonyms": []},
+          {"word": "freshness", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the man is weighing a bag of fruit",
+        "the woman is picking out vegetables",
+        "she is inspecting an apple closely",
+        "he is placing fruit into a bag",
+        "someone is comparing prices of produce"
+      ]
+    },
+    {
+      "scene_id": "supermarket_bakery",
+      "display_name": "Bakery Counter",
+      "image_prompt": "A supermarket bakery counter with fresh bread loaves, pastries, and cakes displayed behind glass. A baker in an apron is placing a fresh tray of bread onto the shelf. A customer is pointing at a pastry, asking the staff member to pack it for them.",
+      "explanation": "A baker is placing fresh bread on display while a customer points at a pastry and asks to have it packed.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "bread", "synonyms": []},
+          {"word": "cake", "synonyms": []},
+          {"word": "bakery", "synonyms": []},
+          {"word": "fresh", "synonyms": []},
+          {"word": "buy", "synonyms": ["purchase"]},
+          {"word": "counter", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "pastry", "synonyms": []},
+          {"word": "loaf", "synonyms": []},
+          {"word": "display case", "synonyms": []},
+          {"word": "bake", "synonyms": []},
+          {"word": "wrap up", "synonyms": ["pack"]},
+          {"word": "freshly baked", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "artisanal", "synonyms": ["handcrafted"]},
+          {"word": "confectionery", "synonyms": []},
+          {"word": "batch", "synonyms": []},
+          {"word": "glaze", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the baker is placing bread on the shelf",
+        "the customer is pointing at a pastry",
+        "the staff member is packing the order",
+        "fresh bread is being displayed",
+        "the customer is asking a question about the cake"
+      ]
+    }
+  ]
+}

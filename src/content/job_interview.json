@@ -1,0 +1,139 @@
+{
+  "category": "Job Interview",
+  "tier_available_in": ["difficult"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "interview_waiting_area",
+      "display_name": "Waiting Area",
+      "image_prompt": "An office waiting area where a job candidate sits nervously holding a folder of documents. A receptionist calls out a name from behind a desk, and another candidate checks their phone while waiting for their turn.",
+      "explanation": "A candidate waits nervously with a folder of documents as the receptionist calls out a name for the next interview.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "wait", "synonyms": []},
+          {"word": "sit", "synonyms": []},
+          {"word": "chair", "synonyms": []},
+          {"word": "folder", "synonyms": []},
+          {"word": "name", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "candidate", "synonyms": ["applicant"]},
+          {"word": "nervous", "synonyms": ["anxious"]},
+          {"word": "call out", "synonyms": ["announce"]},
+          {"word": "documents", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "interviewee", "synonyms": []},
+          {"word": "credentials", "synonyms": []},
+          {"word": "portfolio", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the candidate is sitting and waiting",
+        "the receptionist is calling out a name",
+        "someone is holding a folder of documents",
+        "the candidate looks nervous",
+        "another candidate is checking their phone"
+      ]
+    },
+    {
+      "scene_id": "interview_room",
+      "display_name": "Interview Room",
+      "image_prompt": "A formal interview room with an interviewer asking a candidate questions across a desk. The candidate is answering confidently while the interviewer takes notes on a resume. A glass of water sits on the table.",
+      "explanation": "An interviewer is asking a candidate questions and taking notes on their resume while the candidate answers confidently.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "question", "synonyms": []},
+          {"word": "answer", "synonyms": []},
+          {"word": "desk", "synonyms": []},
+          {"word": "job", "synonyms": []},
+          {"word": "talk", "synonyms": ["speak"]}
+        ],
+        "medium": [
+          {"word": "interviewer", "synonyms": []},
+          {"word": "resume", "synonyms": ["CV"]},
+          {"word": "confident", "synonyms": []},
+          {"word": "take notes", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "qualification", "synonyms": []},
+          {"word": "experience", "synonyms": ["background"]},
+          {"word": "assess", "synonyms": ["evaluate"]}
+        ]
+      },
+      "actions": [
+        "the interviewer is asking questions",
+        "the candidate is answering confidently",
+        "the interviewer is taking notes",
+        "someone is reviewing the resume",
+        "the candidate is explaining their experience"
+      ]
+    },
+    {
+      "scene_id": "interview_negotiation_room",
+      "display_name": "Negotiation Room",
+      "image_prompt": "A meeting room where an HR manager and a candidate are discussing a job offer across the table. Documents with a salary figure are visible, and the HR manager is pointing to a clause while the candidate listens thoughtfully.",
+      "explanation": "An HR manager discusses a job offer with a candidate, pointing to a clause in the document while the candidate listens.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "talk", "synonyms": ["discuss"]},
+          {"word": "job", "synonyms": []},
+          {"word": "offer", "synonyms": []},
+          {"word": "paper", "synonyms": ["document"]},
+          {"word": "listen", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "negotiate", "synonyms": []},
+          {"word": "salary", "synonyms": ["pay"]},
+          {"word": "job offer", "synonyms": []},
+          {"word": "clause", "synonyms": ["term"]}
+        ],
+        "hard": [
+          {"word": "compensation package", "synonyms": []},
+          {"word": "terms and conditions", "synonyms": []},
+          {"word": "counteroffer", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the HR manager is discussing the job offer",
+        "the manager is pointing to a clause",
+        "the candidate is listening thoughtfully",
+        "they are reviewing the salary figure",
+        "the candidate is asking about the offer"
+      ]
+    },
+    {
+      "scene_id": "interview_presentation_room",
+      "display_name": "Presentation Room",
+      "image_prompt": "A presentation room where a candidate is presenting a project on a screen to a panel of three interviewers. The panel is taking notes while the candidate points to a chart. A laptop and clicker sit on the podium.",
+      "explanation": "A candidate presents a project to a panel of interviewers, pointing to a chart while they take notes.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "screen", "synonyms": []},
+          {"word": "talk", "synonyms": ["present"]},
+          {"word": "chart", "synonyms": []},
+          {"word": "show", "synonyms": []},
+          {"word": "listen", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "present", "synonyms": ["give a presentation"]},
+          {"word": "panel", "synonyms": []},
+          {"word": "point to", "synonyms": ["indicate"]},
+          {"word": "project", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "evaluate performance", "synonyms": []},
+          {"word": "articulate", "synonyms": ["express clearly"]},
+          {"word": "case study", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the candidate is presenting the project",
+        "the panel is taking notes",
+        "the candidate is pointing to a chart",
+        "the interviewers are listening",
+        "someone is asking a follow-up question"
+      ]
+    }
+  ]
+}

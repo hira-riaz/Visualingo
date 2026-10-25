@@ -1,0 +1,140 @@
+{
+  "category": "Office",
+  "tier_available_in": ["moderate"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "office_reception",
+      "display_name": "Reception",
+      "image_prompt": "A modern office reception area with a receptionist answering a phone call at a front desk. A visitor is signing in at a guest book, and another is sitting on a waiting couch reading a magazine. A company logo wall is in the background.",
+      "explanation": "A receptionist is answering a phone call while a visitor signs in and another waits on the couch.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "desk", "synonyms": []},
+          {"word": "phone", "synonyms": []},
+          {"word": "visitor", "synonyms": ["guest"]},
+          {"word": "wait", "synonyms": []},
+          {"word": "sign", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "receptionist", "synonyms": ["front desk staff"]},
+          {"word": "sign in", "synonyms": ["check in"]},
+          {"word": "appointment", "synonyms": []},
+          {"word": "waiting area", "synonyms": ["lobby"]}
+        ],
+        "hard": [
+          {"word": "greet", "synonyms": ["welcome"]},
+          {"word": "correspondence", "synonyms": []},
+          {"word": "front-of-house", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the receptionist is answering the phone",
+        "the visitor is signing in",
+        "someone is reading a magazine on the couch",
+        "the receptionist is greeting a guest",
+        "a visitor is waiting to be called"
+      ]
+    },
+    {
+      "scene_id": "office_meeting_room",
+      "display_name": "Meeting Room",
+      "image_prompt": "A glass-walled meeting room with a group of colleagues around a table discussing a project. One person is presenting on a screen, another is taking notes, and a third is asking a question. Coffee cups and notepads are on the table.",
+      "explanation": "A team is discussing a project in the meeting room while one person presents and another takes notes.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "meeting", "synonyms": []},
+          {"word": "table", "synonyms": []},
+          {"word": "screen", "synonyms": []},
+          {"word": "talk", "synonyms": ["discuss"]},
+          {"word": "notes", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "present", "synonyms": ["give a presentation"]},
+          {"word": "colleague", "synonyms": ["coworker"]},
+          {"word": "discuss", "synonyms": []},
+          {"word": "agenda", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "negotiate", "synonyms": []},
+          {"word": "stakeholder", "synonyms": []},
+          {"word": "proposal", "synonyms": []},
+          {"word": "brainstorm", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "one person is presenting on the screen",
+        "someone is taking notes",
+        "colleagues are discussing the project",
+        "a person is asking a question",
+        "the team is sitting around the table"
+      ]
+    },
+    {
+      "scene_id": "office_desk_area",
+      "display_name": "Desk Area",
+      "image_prompt": "An open-plan office desk area with an employee typing on a computer while wearing headphones. A colleague at the next desk is on a phone call, and another is reviewing documents. Monitors, keyboards, and plants decorate the desks.",
+      "explanation": "An employee is typing at their computer while a colleague takes a phone call and another reviews documents.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "computer", "synonyms": []},
+          {"word": "type", "synonyms": []},
+          {"word": "desk", "synonyms": []},
+          {"word": "phone call", "synonyms": []},
+          {"word": "work", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "document", "synonyms": []},
+          {"word": "review", "synonyms": ["check"]},
+          {"word": "headphones", "synonyms": []},
+          {"word": "open-plan office", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "productivity", "synonyms": []},
+          {"word": "workflow", "synonyms": []},
+          {"word": "deadline", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the employee is typing on the computer",
+        "the colleague is on a phone call",
+        "someone is reviewing documents",
+        "she is wearing headphones while working",
+        "he is checking his monitor"
+      ]
+    },
+    {
+      "scene_id": "office_pantry",
+      "display_name": "Pantry",
+      "image_prompt": "A small office pantry with colleagues making coffee at a machine and chatting during a break. One person is taking a snack from a shelf, and another is washing a mug at the sink. A fridge and microwave are in the corner.",
+      "explanation": "Colleagues are chatting over coffee during a break while one takes a snack and another washes a mug.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "coffee", "synonyms": []},
+          {"word": "break", "synonyms": []},
+          {"word": "snack", "synonyms": []},
+          {"word": "chat", "synonyms": ["talk"]},
+          {"word": "sink", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "coffee machine", "synonyms": []},
+          {"word": "microwave", "synonyms": []},
+          {"word": "break room", "synonyms": ["pantry"]},
+          {"word": "colleague", "synonyms": ["coworker"]}
+        ],
+        "hard": [
+          {"word": "casual conversation", "synonyms": ["small talk"]},
+          {"word": "unwind", "synonyms": ["relax"]},
+          {"word": "refreshment", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "colleagues are making coffee",
+        "someone is taking a snack from the shelf",
+        "a person is washing a mug",
+        "they are chatting during the break",
+        "someone is opening the fridge"
+      ]
+    }
+  ]
+}

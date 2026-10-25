@@ -1,0 +1,139 @@
+{
+  "category": "Bank",
+  "tier_available_in": ["difficult"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "bank_counter",
+      "display_name": "Bank Counter",
+      "image_prompt": "A bank counter with a teller helping a customer deposit cash. The teller is counting banknotes while the customer fills out a deposit slip. A queue number display and security camera are visible above the counter.",
+      "explanation": "A teller is counting banknotes for a customer's deposit while the customer fills out a deposit slip.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "money", "synonyms": ["cash"]},
+          {"word": "bank", "synonyms": []},
+          {"word": "counter", "synonyms": []},
+          {"word": "count", "synonyms": []},
+          {"word": "customer", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "teller", "synonyms": ["bank clerk"]},
+          {"word": "deposit", "synonyms": []},
+          {"word": "banknote", "synonyms": ["bill"]},
+          {"word": "deposit slip", "synonyms": ["form"]}
+        ],
+        "hard": [
+          {"word": "transaction", "synonyms": []},
+          {"word": "withdrawal", "synonyms": []},
+          {"word": "account balance", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the teller is counting banknotes",
+        "the customer is filling out a deposit slip",
+        "the teller is helping a customer",
+        "someone is depositing cash",
+        "the customer is waiting at the counter"
+      ]
+    },
+    {
+      "scene_id": "bank_atm_area",
+      "display_name": "ATM Area",
+      "image_prompt": "A bank's ATM area with a person withdrawing cash from a machine, entering a PIN code carefully. Another person waits behind a safety distance line. A security guard stands near the entrance monitoring the area.",
+      "explanation": "A person is withdrawing cash from the ATM while another waits behind the line and a security guard monitors the area.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "machine", "synonyms": ["ATM"]},
+          {"word": "money", "synonyms": ["cash"]},
+          {"word": "card", "synonyms": []},
+          {"word": "wait", "synonyms": []},
+          {"word": "guard", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "withdraw", "synonyms": []},
+          {"word": "PIN code", "synonyms": ["password"]},
+          {"word": "safety distance", "synonyms": []},
+          {"word": "monitor", "synonyms": ["watch"]}
+        ],
+        "hard": [
+          {"word": "security guard", "synonyms": []},
+          {"word": "surveillance", "synonyms": []},
+          {"word": "cash withdrawal", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the person is withdrawing cash",
+        "someone is entering a PIN code",
+        "another person is waiting behind the line",
+        "the security guard is monitoring the area",
+        "the machine is dispensing money"
+      ]
+    },
+    {
+      "scene_id": "bank_meeting_room",
+      "display_name": "Meeting Room",
+      "image_prompt": "A bank meeting room where a financial advisor is explaining a loan agreement to a couple. Documents and a calculator sit on the table, and a laptop displays a chart. The advisor is pointing to a figure on a paper.",
+      "explanation": "A financial advisor is explaining a loan agreement to a couple, pointing to figures on a document.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "money", "synonyms": []},
+          {"word": "table", "synonyms": []},
+          {"word": "explain", "synonyms": []},
+          {"word": "paper", "synonyms": ["document"]},
+          {"word": "sign", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "advisor", "synonyms": ["consultant"]},
+          {"word": "loan", "synonyms": []},
+          {"word": "agreement", "synonyms": ["contract"]},
+          {"word": "interest rate", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "financial advisor", "synonyms": []},
+          {"word": "installment", "synonyms": []},
+          {"word": "collateral", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the advisor is explaining the loan agreement",
+        "the couple is reviewing documents",
+        "the advisor is pointing to a figure",
+        "someone is using a calculator",
+        "the couple is signing paperwork"
+      ]
+    },
+    {
+      "scene_id": "bank_waiting_area",
+      "display_name": "Waiting Area",
+      "image_prompt": "A bank waiting area with customers sitting on chairs holding numbered tickets. A digital screen displays the current number being served. One customer checks their phone while another reads a brochure about savings accounts.",
+      "explanation": "Customers wait with numbered tickets while a digital screen shows which number is being served.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "wait", "synonyms": []},
+          {"word": "chair", "synonyms": []},
+          {"word": "number", "synonyms": []},
+          {"word": "screen", "synonyms": []},
+          {"word": "customer", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "numbered ticket", "synonyms": []},
+          {"word": "brochure", "synonyms": ["pamphlet"]},
+          {"word": "savings account", "synonyms": []},
+          {"word": "be served", "synonyms": ["be called"]}
+        ],
+        "hard": [
+          {"word": "queue system", "synonyms": []},
+          {"word": "financial product", "synonyms": []},
+          {"word": "customer service", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "customers are waiting with numbered tickets",
+        "the screen is displaying the current number",
+        "someone is reading a brochure",
+        "a customer is checking their phone",
+        "people are sitting in the waiting area"
+      ]
+    }
+  ]
+}

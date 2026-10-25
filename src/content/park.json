@@ -1,0 +1,145 @@
+{
+  "category": "Park",
+  "tier_available_in": ["easy"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "park_playground",
+      "display_name": "Playground Area",
+      "image_prompt": "A sunny park playground with children playing on swings and a slide. A parent is pushing a child on a swing while another child climbs a small climbing frame. Benches surround the playground and trees line the path.",
+      "explanation": "Children are playing on the swings and slide while a parent watches and pushes a swing.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "swing", "synonyms": []},
+          {"word": "slide", "synonyms": []},
+          {"word": "play", "synonyms": []},
+          {"word": "child", "synonyms": ["kid"]},
+          {"word": "bench", "synonyms": []},
+          {"word": "push", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "climbing frame", "synonyms": []},
+          {"word": "supervise", "synonyms": ["watch over"]},
+          {"word": "parent", "synonyms": ["guardian"]},
+          {"word": "playground equipment", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "physical development", "synonyms": []},
+          {"word": "coordination", "synonyms": []},
+          {"word": "recreational area", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the parent is pushing a child on the swing",
+        "a child is climbing the frame",
+        "children are playing on the slide",
+        "someone is sitting on a bench",
+        "the parent is watching the children"
+      ]
+    },
+    {
+      "scene_id": "park_picnic_area",
+      "display_name": "Picnic Area",
+      "image_prompt": "A grassy picnic area with a family sitting on a blanket, eating sandwiches from a basket. A father is pouring juice into cups, and a dog is lying nearby. Trees provide shade and a picnic table stands close by.",
+      "explanation": "A family is enjoying a picnic on a blanket, eating food from a basket with a dog resting nearby.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "picnic", "synonyms": []},
+          {"word": "eat", "synonyms": []},
+          {"word": "basket", "synonyms": []},
+          {"word": "blanket", "synonyms": []},
+          {"word": "dog", "synonyms": []},
+          {"word": "grass", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "pour", "synonyms": []},
+          {"word": "shade", "synonyms": []},
+          {"word": "sandwich", "synonyms": []},
+          {"word": "picnic table", "synonyms": []},
+          {"word": "gather", "synonyms": ["get together"]}
+        ],
+        "hard": [
+          {"word": "outdoor gathering", "synonyms": []},
+          {"word": "leisurely", "synonyms": []},
+          {"word": "al fresco", "synonyms": ["outdoors"]}
+        ]
+      },
+      "actions": [
+        "the family is sitting on a blanket",
+        "the father is pouring juice",
+        "they are eating sandwiches",
+        "the dog is resting nearby",
+        "someone is unpacking the picnic basket"
+      ]
+    },
+    {
+      "scene_id": "park_lake",
+      "display_name": "Lake",
+      "image_prompt": "A peaceful park lake with ducks swimming near the shore. A person is feeding the ducks with bread from a bag. Another person is sitting on a bench reading, and a couple is rowing a small boat in the distance.",
+      "explanation": "A person is feeding ducks by the lake while another sits reading and a couple rows a boat in the distance.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "lake", "synonyms": []},
+          {"word": "duck", "synonyms": []},
+          {"word": "water", "synonyms": []},
+          {"word": "boat", "synonyms": []},
+          {"word": "feed", "synonyms": []},
+          {"word": "bench", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "shore", "synonyms": ["bank"]},
+          {"word": "row", "synonyms": []},
+          {"word": "swim", "synonyms": []},
+          {"word": "float", "synonyms": []},
+          {"word": "peaceful", "synonyms": ["calm"]}
+        ],
+        "hard": [
+          {"word": "tranquil", "synonyms": ["serene"]},
+          {"word": "waterfowl", "synonyms": []},
+          {"word": "scenic", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the person is feeding the ducks",
+        "the ducks are swimming near the shore",
+        "someone is reading on a bench",
+        "the couple is rowing a boat",
+        "the ducks are gathering near the bread"
+      ]
+    },
+    {
+      "scene_id": "park_jogging_path",
+      "display_name": "Jogging Path",
+      "image_prompt": "A tree-lined jogging path in the park with a woman running while listening to music with earphones. A man is stretching before his run near a signpost, and a cyclist rides past on the adjacent path.",
+      "explanation": "A woman is jogging along the path while a man stretches nearby and a cyclist rides past.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "run", "synonyms": ["jog"]},
+          {"word": "path", "synonyms": []},
+          {"word": "bike", "synonyms": []},
+          {"word": "walk", "synonyms": []},
+          {"word": "exercise", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "stretch", "synonyms": []},
+          {"word": "cyclist", "synonyms": []},
+          {"word": "pace", "synonyms": []},
+          {"word": "earphones", "synonyms": ["headphones"]},
+          {"word": "warm up", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "cardiovascular", "synonyms": []},
+          {"word": "endurance", "synonyms": ["stamina"]},
+          {"word": "fitness routine", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the woman is jogging along the path",
+        "the man is stretching before his run",
+        "the cyclist is riding past",
+        "she is listening to music while running",
+        "he is warming up near the signpost"
+      ]
+    }
+  ]
+}

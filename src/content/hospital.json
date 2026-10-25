@@ -1,0 +1,139 @@
+{
+  "category": "Hospital",
+  "tier_available_in": ["difficult"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "hospital_ward",
+      "display_name": "Ward",
+      "image_prompt": "A hospital ward with a patient resting in bed connected to a monitor. A nurse is checking the patient's temperature, and a doctor reviews a chart at the foot of the bed. A visitor sits quietly in a chair nearby.",
+      "explanation": "A nurse checks a patient's temperature while a doctor reviews their chart and a visitor sits nearby.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "bed", "synonyms": []},
+          {"word": "doctor", "synonyms": []},
+          {"word": "nurse", "synonyms": []},
+          {"word": "sick", "synonyms": ["ill"]},
+          {"word": "patient", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "monitor", "synonyms": []},
+          {"word": "temperature", "synonyms": []},
+          {"word": "chart", "synonyms": ["medical record"]},
+          {"word": "recover", "synonyms": ["get better"]}
+        ],
+        "hard": [
+          {"word": "vital signs", "synonyms": []},
+          {"word": "recovery room", "synonyms": []},
+          {"word": "medical staff", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the nurse is checking the patient's temperature",
+        "the doctor is reviewing the chart",
+        "the patient is resting in bed",
+        "the visitor is sitting nearby",
+        "the nurse is adjusting the monitor"
+      ]
+    },
+    {
+      "scene_id": "hospital_reception",
+      "display_name": "Reception",
+      "image_prompt": "A hospital reception desk where a receptionist is registering a new patient. The patient hands over an ID card while filling in a form. Other people wait on nearby chairs, and signs point toward different departments.",
+      "explanation": "A receptionist is registering a new patient who hands over an ID card while filling in a form.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "desk", "synonyms": []},
+          {"word": "wait", "synonyms": []},
+          {"word": "form", "synonyms": []},
+          {"word": "sign", "synonyms": []},
+          {"word": "patient", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "register", "synonyms": ["check in"]},
+          {"word": "receptionist", "synonyms": []},
+          {"word": "department", "synonyms": []},
+          {"word": "ID card", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "admission", "synonyms": []},
+          {"word": "patient records", "synonyms": []},
+          {"word": "referral", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the receptionist is registering the patient",
+        "the patient is filling in a form",
+        "someone is handing over an ID card",
+        "people are waiting on the chairs",
+        "the receptionist is directing someone to a department"
+      ]
+    },
+    {
+      "scene_id": "hospital_operation_room",
+      "display_name": "Operation Room",
+      "image_prompt": "A sterile hospital operation room with a surgical team wearing masks and gowns around an operating table. One surgeon is focused on the procedure while a nurse hands over an instrument. Monitors display vital signs on the wall.",
+      "explanation": "A surgical team works around the operating table, with a nurse handing an instrument to the focused surgeon.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "doctor", "synonyms": ["surgeon"]},
+          {"word": "nurse", "synonyms": []},
+          {"word": "mask", "synonyms": []},
+          {"word": "table", "synonyms": []},
+          {"word": "hospital", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "surgical team", "synonyms": []},
+          {"word": "operating table", "synonyms": []},
+          {"word": "instrument", "synonyms": ["tool"]},
+          {"word": "procedure", "synonyms": ["operation"]}
+        ],
+        "hard": [
+          {"word": "anesthesia", "synonyms": []},
+          {"word": "sterile environment", "synonyms": []},
+          {"word": "surgical precision", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the surgical team is performing the procedure",
+        "the nurse is handing over an instrument",
+        "the surgeon is focused on the operation",
+        "the monitors are displaying vital signs",
+        "the team is wearing masks and gowns"
+      ]
+    },
+    {
+      "scene_id": "hospital_consultation_room",
+      "display_name": "Consultation Room",
+      "image_prompt": "A hospital consultation room where a doctor is explaining test results to a patient, pointing at an X-ray on a lightbox. The patient listens attentively while holding a folder of medical documents.",
+      "explanation": "A doctor explains test results to a patient by pointing at an X-ray while the patient listens attentively.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "doctor", "synonyms": []},
+          {"word": "patient", "synonyms": []},
+          {"word": "explain", "synonyms": []},
+          {"word": "listen", "synonyms": []},
+          {"word": "test", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "X-ray", "synonyms": []},
+          {"word": "test results", "synonyms": []},
+          {"word": "consultation", "synonyms": []},
+          {"word": "medical documents", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "diagnosis", "synonyms": []},
+          {"word": "treatment plan", "synonyms": []},
+          {"word": "prognosis", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the doctor is explaining the test results",
+        "the doctor is pointing at the X-ray",
+        "the patient is listening attentively",
+        "the patient is holding a folder of documents",
+        "the doctor is discussing the diagnosis"
+      ]
+    }
+  ]
+}

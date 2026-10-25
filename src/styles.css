@@ -1,0 +1,206 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition — "Pastel isometric learning" direction.
+ *
+ * Soft lavender-white canvas, bold dark headings, pastel category/tier
+ * cards, and a chunky candy-pink primary action. Lexend is loaded via a
+ * <link> in src/routes/__root.tsx and referenced through --font-sans.
+ */
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+
+  /* Pastel accent palette (soft / line / pop / deep per hue) */
+  --color-mint-soft: oklch(0.979 0.021 166.113);
+  --color-mint-line: oklch(0.95 0.052 163.051);
+  --color-mint-pop: oklch(0.696 0.17 162.48);
+  --color-mint-deep: oklch(0.378 0.077 168.94);
+
+  --color-honey-soft: oklch(0.987 0.022 95.277);
+  --color-honey-line: oklch(0.962 0.059 95.617);
+  --color-honey-pop: oklch(0.769 0.188 70.08);
+  --color-honey-deep: oklch(0.473 0.137 46.201);
+
+  --color-rose-soft: oklch(0.969 0.015 12.422);
+  --color-rose-line: oklch(0.941 0.03 12.58);
+  --color-rose-pop: oklch(0.645 0.246 16.439);
+  --color-rose-deep: oklch(0.455 0.188 13.697);
+
+  --color-sky-soft: oklch(0.977 0.013 236.62);
+  --color-sky-line: oklch(0.951 0.026 236.824);
+  --color-sky-pop: oklch(0.685 0.169 237.323);
+  --color-sky-deep: oklch(0.443 0.11 240.79);
+
+  --color-lilac-soft: oklch(0.969 0.016 293.756);
+  --color-lilac-line: oklch(0.943 0.029 294.588);
+  --color-lilac-pop: oklch(0.606 0.25 292.717);
+  --color-lilac-deep: oklch(0.38 0.189 293.745);
+
+  --color-candy-soft: oklch(0.971 0.014 343.198);
+  --color-candy-line: oklch(0.948 0.028 342.258);
+  --color-candy-pop: oklch(0.656 0.241 354.308);
+  --color-candy-deep: oklch(0.525 0.223 3.958);
+  --color-candy-shadow: oklch(0.591 0.218 0.584);
+
+  --color-ink: oklch(0.208 0.042 265.755);
+  --color-ink-soft: oklch(0.279 0.041 260.031);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 1.25rem;
+  --background: oklch(0.982 0.006 280);
+  --foreground: oklch(0.208 0.042 265.755);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.208 0.042 265.755);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.656 0.241 354.308);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.969 0.016 293.756);
+  --secondary-foreground: oklch(0.38 0.189 293.745);
+  --muted: oklch(0.968 0.007 247.896);
+  --muted-foreground: oklch(0.554 0.046 257.417);
+  --accent: oklch(0.971 0.014 343.198);
+  --accent-foreground: oklch(0.525 0.223 3.958);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.928 0.014 270);
+  --input: oklch(0.928 0.014 270);
+  --ring: oklch(0.656 0.241 354.308);
+  --chart-1: oklch(0.656 0.241 354.308);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.685 0.169 237.323);
+  --chart-4: oklch(0.769 0.188 70.08);
+  --chart-5: oklch(0.606 0.25 292.717);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-primary: oklch(0.656 0.241 354.308);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.969 0.016 293.756);
+  --sidebar-accent-foreground: oklch(0.38 0.189 293.745);
+  --sidebar-border: oklch(0.928 0.014 270);
+  --sidebar-ring: oklch(0.656 0.241 354.308);
+}
+
+.dark {
+  --background: oklch(0.18 0.03 275);
+  --foreground: oklch(0.96 0.01 280);
+  --card: oklch(0.24 0.035 275);
+  --card-foreground: oklch(0.96 0.01 280);
+  --popover: oklch(0.24 0.035 275);
+  --popover-foreground: oklch(0.96 0.01 280);
+  --primary: oklch(0.75 0.15 355);
+  --primary-foreground: oklch(0.24 0.05 355);
+  --secondary: oklch(0.3 0.05 290);
+  --secondary-foreground: oklch(0.9 0.05 295);
+  --muted: oklch(0.3 0.04 275);
+  --muted-foreground: oklch(0.75 0.04 270);
+  --accent: oklch(0.34 0.07 355);
+  --accent-foreground: oklch(0.93 0.04 350);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.96 0.01 280);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.75 0.15 355);
+  --chart-1: oklch(0.75 0.15 355);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.685 0.169 237.323);
+  --chart-4: oklch(0.769 0.188 70.08);
+  --chart-5: oklch(0.702 0.183 293.541);
+  --sidebar: oklch(0.24 0.035 275);
+  --sidebar-foreground: oklch(0.96 0.01 280);
+  --sidebar-primary: oklch(0.75 0.15 355);
+  --sidebar-primary-foreground: oklch(0.24 0.05 355);
+  --sidebar-accent: oklch(0.3 0.05 290);
+  --sidebar-accent-foreground: oklch(0.9 0.05 295);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.75 0.15 355);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Chunky candy button: solid bottom shadow that compresses on press */
+@utility btn-candy {
+  border-radius: var(--radius-2xl);
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-weight: 700;
+  box-shadow: 0 6px 0 0 var(--color-candy-shadow);
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background-color 120ms ease;
+
+  &:hover {
+    background-color: color-mix(in oklab, var(--color-primary) 92%, black);
+  }
+
+  &:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 0 var(--color-candy-shadow);
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "category": "School",
+  "tier_available_in": ["easy"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "school_classroom",
+      "display_name": "Classroom",
+      "image_prompt": "A bright classroom with a teacher standing at a whiteboard explaining a lesson. Several students sit at desks in rows, one student is raising their hand, another is writing in a notebook, a third is reading a book. There is a bookshelf in the corner and a clock on the wall.",
+      "explanation": "A teacher is explaining a lesson to students who are sitting at their desks. One student raises a hand to ask a question, while others write and read.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "teacher", "synonyms": ["instructor"]},
+          {"word": "student", "synonyms": ["pupil"]},
+          {"word": "desk", "synonyms": []},
+          {"word": "book", "synonyms": []},
+          {"word": "chair", "synonyms": ["seat"]},
+          {"word": "write", "synonyms": []},
+          {"word": "read", "synonyms": []},
+          {"word": "pencil", "synonyms": []},
+          {"word": "board", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "whiteboard", "synonyms": ["blackboard"]},
+          {"word": "explain", "synonyms": ["describe", "teach"]},
+          {"word": "subject", "synonyms": ["topic"]},
+          {"word": "question", "synonyms": []},
+          {"word": "answer", "synonyms": ["reply"]},
+          {"word": "homework", "synonyms": ["assignment"]},
+          {"word": "lesson", "synonyms": ["class"]},
+          {"word": "raise hand", "synonyms": []},
+          {"word": "notebook", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "curriculum", "synonyms": ["syllabus"]},
+          {"word": "discipline", "synonyms": []},
+          {"word": "lecture", "synonyms": []},
+          {"word": "pedagogy", "synonyms": ["teaching method"]},
+          {"word": "attentive", "synonyms": ["focused", "engaged"]},
+          {"word": "cohort", "synonyms": ["class group"]},
+          {"word": "didactic", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the teacher is writing on the board",
+        "a student is raising their hand",
+        "a student is reading a book",
+        "a student is taking notes",
+        "the class is listening to the teacher"
+      ]
+    },
+    {
+      "scene_id": "school_playground",
+      "display_name": "Playground",
+      "image_prompt": "A lively school playground with children playing on swings and a slide. Two kids are playing catch with a ball, one child is climbing a jungle gym, and a group is skipping rope. A teacher supervises from a bench nearby. Trees and a fence are in the background.",
+      "explanation": "Children are playing on the swings and slide during recess, while a teacher watches over them from a bench.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "play", "synonyms": []},
+          {"word": "run", "synonyms": []},
+          {"word": "swing", "synonyms": []},
+          {"word": "slide", "synonyms": []},
+          {"word": "ball", "synonyms": []},
+          {"word": "jump", "synonyms": ["hop"]},
+          {"word": "friend", "synonyms": []},
+          {"word": "fence", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "recess", "synonyms": ["break time"]},
+          {"word": "climb", "synonyms": []},
+          {"word": "supervise", "synonyms": ["watch over"]},
+          {"word": "skip rope", "synonyms": ["jump rope"]},
+          {"word": "jungle gym", "synonyms": ["climbing frame"]},
+          {"word": "catch", "synonyms": ["throw and catch"]},
+          {"word": "playground equipment", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "supervision", "synonyms": ["oversight"]},
+          {"word": "physical activity", "synonyms": []},
+          {"word": "coordination", "synonyms": []},
+          {"word": "energetic", "synonyms": ["lively", "boisterous"]},
+          {"word": "unsupervised", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the children are playing on the swings",
+        "a boy is climbing the jungle gym",
+        "two girls are skipping rope",
+        "the teacher is supervising from a bench",
+        "kids are throwing and catching a ball"
+      ]
+    },
+    {
+      "scene_id": "school_library",
+      "display_name": "Library",
+      "image_prompt": "A quiet school library with tall bookshelves full of colorful books. A librarian is helping a student find a book. Two students sit at a reading table, one is reading silently and another is writing notes. A sign shows a 'quiet please' symbol near the entrance.",
+      "explanation": "Students are reading and studying quietly in the library while a librarian helps someone find a book on the shelves.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "book", "synonyms": []},
+          {"word": "shelf", "synonyms": ["bookshelf"]},
+          {"word": "read", "synonyms": []},
+          {"word": "quiet", "synonyms": ["silent"]},
+          {"word": "table", "synonyms": []},
+          {"word": "librarian", "synonyms": []},
+          {"word": "study", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "borrow", "synonyms": ["check out"]},
+          {"word": "reference", "synonyms": []},
+          {"word": "novel", "synonyms": ["story book"]},
+          {"word": "search", "synonyms": ["look for"]},
+          {"word": "concentrate", "synonyms": ["focus"]},
+          {"word": "aisle", "synonyms": ["row of shelves"]}
+        ],
+        "hard": [
+          {"word": "catalogue", "synonyms": ["index"]},
+          {"word": "archive", "synonyms": []},
+          {"word": "literature", "synonyms": []},
+          {"word": "browse", "synonyms": ["skim through"]},
+          {"word": "reference material", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the librarian is helping a student find a book",
+        "a student is reading silently at the table",
+        "a student is taking notes",
+        "someone is browsing the bookshelves",
+        "a student is returning a borrowed book"
+      ]
+    },
+    {
+      "scene_id": "school_canteen",
+      "display_name": "Canteen",
+      "image_prompt": "A busy school canteen at lunchtime with students sitting at long tables eating and talking. A lunch lady is serving food behind a counter. One student is carrying a tray of food, another is drinking from a water bottle, and a group is laughing together.",
+      "explanation": "Students are eating lunch together at tables in the canteen while a staff member serves food at the counter.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "eat", "synonyms": []},
+          {"word": "food", "synonyms": ["meal"]},
+          {"word": "drink", "synonyms": []},
+          {"word": "table", "synonyms": []},
+          {"word": "tray", "synonyms": []},
+          {"word": "lunch", "synonyms": []},
+          {"word": "talk", "synonyms": ["chat"]}
+        ],
+        "medium": [
+          {"word": "serve", "synonyms": ["hand out"]},
+          {"word": "queue", "synonyms": ["line up"]},
+          {"word": "counter", "synonyms": ["serving area"]},
+          {"word": "portion", "synonyms": ["serving size"]},
+          {"word": "canteen staff", "synonyms": ["lunch lady", "cafeteria worker"]}
+        ],
+        "hard": [
+          {"word": "nutritious", "synonyms": ["healthy"]},
+          {"word": "cafeteria etiquette", "synonyms": []},
+          {"word": "balanced meal", "synonyms": []},
+          {"word": "socialize", "synonyms": ["mingle"]}
+        ]
+      },
+      "actions": [
+        "a student is carrying a tray of food",
+        "the staff member is serving food at the counter",
+        "students are eating and talking at the table",
+        "a student is drinking water",
+        "students are queuing for lunch"
+      ]
+    }
+  ]
+}

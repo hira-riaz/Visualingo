@@ -1,0 +1,139 @@
+{
+  "category": "Pharmacy",
+  "tier_available_in": ["moderate"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "pharmacy_counter",
+      "display_name": "Pharmacy Counter",
+      "image_prompt": "A pharmacy counter where a pharmacist is handing a bag of medicine to a customer and explaining the dosage. A computer screen shows the customer's prescription details, and a line of shelves with medicine boxes stands behind the counter.",
+      "explanation": "A pharmacist is explaining the dosage while handing over a bag of medicine to a customer at the counter.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "medicine", "synonyms": []},
+          {"word": "pharmacist", "synonyms": []},
+          {"word": "buy", "synonyms": []},
+          {"word": "counter", "synonyms": []},
+          {"word": "bag", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "prescription", "synonyms": []},
+          {"word": "dosage", "synonyms": ["dose"]},
+          {"word": "explain", "synonyms": []},
+          {"word": "instructions", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "pharmaceutical", "synonyms": []},
+          {"word": "medication", "synonyms": []},
+          {"word": "side effects", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the pharmacist is handing over the medicine",
+        "the pharmacist is explaining the dosage",
+        "the customer is picking up a prescription",
+        "someone is reading the instructions",
+        "the pharmacist is checking the computer screen"
+      ]
+    },
+    {
+      "scene_id": "pharmacy_medicine_aisle",
+      "display_name": "Medicine Aisle",
+      "image_prompt": "A pharmacy aisle stocked with over-the-counter medicine, vitamins, and first aid supplies. A customer is reading the back of a box to compare products, while another picks up a bottle of vitamins from the shelf.",
+      "explanation": "A customer is comparing products by reading labels while another picks vitamins from the shelf.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "shelf", "synonyms": []},
+          {"word": "medicine", "synonyms": []},
+          {"word": "box", "synonyms": []},
+          {"word": "bottle", "synonyms": []},
+          {"word": "read", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "over-the-counter", "synonyms": []},
+          {"word": "vitamins", "synonyms": []},
+          {"word": "first aid supplies", "synonyms": []},
+          {"word": "compare", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "active ingredient", "synonyms": []},
+          {"word": "supplement", "synonyms": []},
+          {"word": "dosage instructions", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the customer is reading a product label",
+        "someone is comparing two boxes",
+        "a person is picking up vitamins",
+        "the customer is browsing the aisle",
+        "someone is checking the price of medicine"
+      ]
+    },
+    {
+      "scene_id": "pharmacy_waiting_area",
+      "display_name": "Waiting Area",
+      "image_prompt": "A small pharmacy waiting area with a few chairs where patients sit waiting for their prescriptions. One person is reading a health pamphlet, and a screen displays a queue number. A staff member calls out a name from behind the counter.",
+      "explanation": "Patients wait in the pharmacy's seating area for their prescriptions while a staff member calls out a queue number.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "wait", "synonyms": []},
+          {"word": "chair", "synonyms": []},
+          {"word": "sit", "synonyms": []},
+          {"word": "name", "synonyms": []},
+          {"word": "patient", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "queue number", "synonyms": []},
+          {"word": "pamphlet", "synonyms": ["leaflet"]},
+          {"word": "call out", "synonyms": ["announce"]},
+          {"word": "waiting area", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "health information", "synonyms": []},
+          {"word": "turnaround time", "synonyms": []},
+          {"word": "patient care", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "patients are waiting in the seating area",
+        "someone is reading a health pamphlet",
+        "the staff member is calling out a name",
+        "a person is checking the queue number",
+        "someone is sitting quietly waiting"
+      ]
+    },
+    {
+      "scene_id": "pharmacy_consultation_room",
+      "display_name": "Consultation Room",
+      "image_prompt": "A small private consultation room inside a pharmacy where a pharmacist is measuring a patient's blood pressure. The patient sits calmly while the pharmacist notes down the reading on a form. Medical equipment sits neatly on a nearby table.",
+      "explanation": "A pharmacist is measuring a patient's blood pressure in a private consultation room and noting down the reading.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "check", "synonyms": []},
+          {"word": "patient", "synonyms": []},
+          {"word": "room", "synonyms": []},
+          {"word": "sit", "synonyms": []},
+          {"word": "write", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "blood pressure", "synonyms": []},
+          {"word": "consultation", "synonyms": []},
+          {"word": "measure", "synonyms": []},
+          {"word": "medical equipment", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "diagnosis", "synonyms": []},
+          {"word": "clinical assessment", "synonyms": []},
+          {"word": "vital signs", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the pharmacist is measuring blood pressure",
+        "the patient is sitting calmly",
+        "the pharmacist is noting down the reading",
+        "someone is filling out a form",
+        "the pharmacist is using medical equipment"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "category": "Airport",
+  "tier_available_in": ["difficult"],
+  "style_prefix": "Flat vector illustration, modern minimal style, warm natural colors, soft shadows, no text or letters anywhere in the image, wide landscape scene (16:9), realistic everyday setting, similar to a modern language-learning app illustration. Scene: ",
+  "scenes": [
+    {
+      "scene_id": "airport_checkin",
+      "display_name": "Check-in",
+      "image_prompt": "An airport check-in counter where a staff member is weighing a passenger's suitcase and printing a boarding pass. The passenger hands over their passport, and a line of other travelers waits behind with luggage carts.",
+      "explanation": "A staff member is weighing a passenger's suitcase and printing a boarding pass while other travelers wait in line.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "suitcase", "synonyms": ["luggage"]},
+          {"word": "passport", "synonyms": []},
+          {"word": "line", "synonyms": ["queue"]},
+          {"word": "ticket", "synonyms": []},
+          {"word": "counter", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "check-in", "synonyms": []},
+          {"word": "boarding pass", "synonyms": []},
+          {"word": "weigh", "synonyms": []},
+          {"word": "luggage cart", "synonyms": ["trolley"]}
+        ],
+        "hard": [
+          {"word": "baggage allowance", "synonyms": []},
+          {"word": "itinerary", "synonyms": []},
+          {"word": "excess baggage", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the staff member is weighing the suitcase",
+        "the passenger is handing over their passport",
+        "someone is printing a boarding pass",
+        "travelers are waiting in line",
+        "a passenger is pushing a luggage cart"
+      ]
+    },
+    {
+      "scene_id": "airport_security",
+      "display_name": "Security Checkpoint",
+      "image_prompt": "An airport security checkpoint where a traveler places a bag on a conveyor belt for scanning. A security officer checks a passenger's ID, and another passenger walks through a metal detector with arms raised.",
+      "explanation": "A traveler places a bag on the conveyor belt for scanning while a security officer checks another passenger's ID.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "bag", "synonyms": []},
+          {"word": "check", "synonyms": []},
+          {"word": "officer", "synonyms": []},
+          {"word": "walk", "synonyms": []},
+          {"word": "ID", "synonyms": ["identification"]}
+        ],
+        "medium": [
+          {"word": "conveyor belt", "synonyms": []},
+          {"word": "metal detector", "synonyms": []},
+          {"word": "security checkpoint", "synonyms": []},
+          {"word": "scan", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "security clearance", "synonyms": []},
+          {"word": "screening process", "synonyms": []},
+          {"word": "prohibited item", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "the traveler is placing a bag on the belt",
+        "the officer is checking a passenger's ID",
+        "a passenger is walking through the metal detector",
+        "someone is raising their arms for screening",
+        "the bag is being scanned"
+      ]
+    },
+    {
+      "scene_id": "airport_boarding_gate",
+      "display_name": "Boarding Gate",
+      "image_prompt": "A busy airport boarding gate with passengers lining up to board a plane. A gate agent is scanning boarding passes, and a family is seated nearby waiting for their turn. A departure screen shows the flight information.",
+      "explanation": "Passengers are lining up to board while a gate agent scans boarding passes and a family waits nearby.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "plane", "synonyms": ["airplane"]},
+          {"word": "line", "synonyms": ["queue"]},
+          {"word": "seat", "synonyms": []},
+          {"word": "wait", "synonyms": []},
+          {"word": "gate", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "board", "synonyms": ["get on the plane"]},
+          {"word": "gate agent", "synonyms": []},
+          {"word": "boarding pass", "synonyms": []},
+          {"word": "departure screen", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "boarding process", "synonyms": []},
+          {"word": "priority boarding", "synonyms": []},
+          {"word": "flight information", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "passengers are lining up to board",
+        "the gate agent is scanning boarding passes",
+        "a family is waiting for their turn",
+        "someone is checking the departure screen",
+        "passengers are boarding the plane"
+      ]
+    },
+    {
+      "scene_id": "airport_baggage_claim",
+      "display_name": "Baggage Claim",
+      "image_prompt": "A baggage claim area with passengers waiting around a conveyor belt for their luggage. One passenger is lifting a suitcase off the belt, while another checks a luggage tag. A lost baggage counter is visible in the background.",
+      "explanation": "Passengers wait at the baggage claim as one lifts a suitcase off the belt and another checks a luggage tag.",
+      "vocab_bank": {
+        "easy": [
+          {"word": "suitcase", "synonyms": ["luggage"]},
+          {"word": "wait", "synonyms": []},
+          {"word": "belt", "synonyms": []},
+          {"word": "lift", "synonyms": ["pick up"]},
+          {"word": "bag", "synonyms": []}
+        ],
+        "medium": [
+          {"word": "baggage claim", "synonyms": []},
+          {"word": "luggage tag", "synonyms": []},
+          {"word": "conveyor belt", "synonyms": []},
+          {"word": "lost baggage", "synonyms": []}
+        ],
+        "hard": [
+          {"word": "baggage retrieval", "synonyms": []},
+          {"word": "misplaced luggage", "synonyms": []},
+          {"word": "claim counter", "synonyms": []}
+        ]
+      },
+      "actions": [
+        "passengers are waiting around the belt",
+        "someone is lifting a suitcase off the belt",
+        "a passenger is checking a luggage tag",
+        "the conveyor belt is moving",
+        "someone is going to the lost baggage counter"
+      ]
+    }
+  ]
+}
