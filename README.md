@@ -8,7 +8,7 @@ Visualingo is a visual English learning game for adult learners. You see an illu
 - **Three difficulty tiers** — Easy, Moderate, and Difficult. The tier only decides which categories you can pick from; scoring stays the same.
 - **Two scenes per round** — you describe two randomly shuffled scenes from your chosen category, then see your results.
 - **Speak or type** — built-in speech recognition with an automatic "Type instead" fallback when the browser doesn't support the microphone.
-- **Instant CEFR estimate** — matched vocabulary, grammar signals (connectors, sentence variety, tense usage), and scene coverage combine into a composite score mapped to A1–C1, with a plain-language feedback line.
+- **Instant CEFR estimate** — matched vocabulary, grammar signals (connectors, sentence variety, tense usage), and scene coverage combine into a composite score mapped to A1–C2, with a plain-language feedback line.
 - **Progress you keep** — every completed round is saved locally on your device: date, category, scenes, tier, level, score, the words you used, and the bonus vocabulary you missed. The Progress screen shows your recent sessions and a vocabulary-growth chart.
 - **Honest confidence labels** — every level shown says "Based on your last N sessions," so you always know how much data is behind it.
 
