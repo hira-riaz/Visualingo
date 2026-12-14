@@ -1,6 +1,6 @@
 # Visualingo
 
-Visualingo is a visual English learning game for adult learners. You see an illustrated everyday scene and describe it out loud or by typing. The app then estimates your English level on the CEFR scale (A1–C1) using a deterministic, rule-based scoring engine.
+Visualingo is a visual English learning game for adult learners. You see an illustrated everyday scene and describe it out loud or by typing. The app then estimates your English level on the CEFR scale (A1–C2) using a deterministic, rule-based scoring engine.
 
 ## What's Inside
 
